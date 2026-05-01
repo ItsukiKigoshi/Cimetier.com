@@ -22,6 +22,8 @@
   - https://musicbrainz.org/
   - Loadingアイコンやスケルトンがベストプラクティスとされているが本当にそうか？別に何も表示されなくても良くないか？
   - AIに任せるとそんな静的なサイトは出ないだろうから自分で書かないとだな
+- No AI Code Writing Policy
+  - LLM is only used for Quality and Security Management (Not for Design and Creativity)
 
 ## 対象
 
