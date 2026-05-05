@@ -14,6 +14,8 @@
   - カルーセルは動かないし動画も表示されない
   - そのためには，あえて書き慣れていないSvelteやDjangoに挑戦してみても良いだろう
     - SvelteKit+Hono
+      - https://www.offerzen.com/community/svelte-origins-documentary
+        - SvelteのInteractivityやnicheさ, minimalityは芸術を扱う今回のプロジェクトにとても近そう
     - Vue
   - 古き良きインターネットと，人間性への回帰
   - 近頃のWebは動的が過ぎる
