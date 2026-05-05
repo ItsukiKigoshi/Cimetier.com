@@ -16,9 +16,12 @@
     - SvelteKit
       - https://www.offerzen.com/community/svelte-origins-documentary
         - SvelteのInteractivityやnicheさ, minimalityは芸術を扱う今回のプロジェクトにとても近そう
+        - \[slug\]で生成されるページはstaticになる？検索エンジンにindexされないなら検索に不利?
+          - https://svelte.dev/docs/kit/seo
       - とりあえずSvelteKitでつくりはじめて，必要になればAstroに載せる
       - 特徴: アニメーション，エッジ環境，軽快さ，シンプルさ
     - Vue+Nuxt
+    - モバイルアプリかするなら他の技術選定?
     - Hono
   - 古き良きインターネットと，人間性への回帰
   - 近頃のWebは動的が過ぎる
