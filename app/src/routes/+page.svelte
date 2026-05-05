@@ -1,5 +1,5 @@
-<h1>Thank you for Having Me,SvelteKit</h1>
-<p>This is my first Svelte App</p>
+<h1>Cimetier.com</h1>
+<p>Where the Art Dies</p>
 <a href="/○">○</a>
 <a href="/△">△</a>
 <a href="/□">□</a>

@@ -34,6 +34,19 @@
 - No AI Code Writing Policy
   - LLM is only used for Quality and Security Management (Not for Design and Creativity)
 
+## Deployment
+
+- 見積りする
+
+- [AWS Amplify](https://docs.aws.amazon.com/amplify/latest/userguide/get-started-sveltekit.html)
+- [Google Cloud Run](https://docs.cloud.google.com/run/docs/quickstarts/frameworks/deploy-sveltekit-service)
+- [Vercel](https://vercel.com/docs/frameworks/full-stack/sveltekit)
+- [Railway](https://docs.railway.com/guides/sveltekit)
+- [Cloudflare](https://developers.cloudflare.com/pages/framework-guides/deploy-a-svelte-kit-site/)
+- [Render](https://render.com/docs/deploy-sveltekit)
+- [Fly.io](https://fly.io/docs/js/frameworks/svelte/)
+- [Netlify](https://docs.netlify.com/build/frameworks/framework-setup-guides/sveltekit/)
+
 ## 対象
 
 - 美術館  
