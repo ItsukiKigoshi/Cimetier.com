@@ -13,14 +13,17 @@
 - 敢えて非動的な（jQueryっぽい？）UIにしたいかも．気の散らない．
   - カルーセルは動かないし動画も表示されない
   - そのためには，あえて書き慣れていないSvelteやDjangoに挑戦してみても良いだろう
-    - SvelteKit+Hono
+    - SvelteKit
       - https://www.offerzen.com/community/svelte-origins-documentary
         - SvelteのInteractivityやnicheさ, minimalityは芸術を扱う今回のプロジェクトにとても近そう
-    - Vue
+      - とりあえずSvelteKitでつくりはじめて，必要になればAstroに載せる
+      - 特徴: アニメーション，エッジ環境，軽快さ，シンプルさ
+    - Vue+Nuxt
+    - Hono
   - 古き良きインターネットと，人間性への回帰
   - 近頃のWebは動的が過ぎる
   - https://www.allmusic.com/
-  - rateyourmusic
+  - https://rateyourmusic.com/
   - https://musicbrainz.org/
   - Loadingアイコンやスケルトンがベストプラクティスとされているが本当にそうか？別に何も表示されなくても良くないか？
   - AIに任せるとそんな静的なサイトは出ないだろうから自分で書かないとだな
